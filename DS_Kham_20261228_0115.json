@@ -1,0 +1,702 @@
+{
+  "app": "VNPT_HIS_HELPER",
+  "type": "VISIT_DS_KHAM_BACKUP",
+  "version": "1.0",
+  "exportedAt": "2026-12-27T18:15:12.457Z",
+  "activeListId": 6,
+  "listCounter": 70,
+  "baseTime": 420,
+  "colorIndex": 0,
+  "globalColorToggle": true,
+  "lists": [
+    {
+      "id": 2,
+      "name": "TQ Nam",
+      "color": "#e7d6ff",
+      "showColor": true,
+      "text": "1. TRƯƠNG VĂN NGÔI (B) 07:37: K64.8 - Bệnh trĩ xác định khác- trĩ sa dạng vòng. Xử trí:\n2. NGUYỄN VĂN KEN (E) 07:42: D21.9 - U lành mô liên kết và/hoặc mô mềm khác, không xác định. Xử trí:\n3. NGUYỄN HỮU THẮNG (G) 07:35: A09.9 - Viêm dạ dày - ruột và/hoặc đại tràng không xác định căn nguyên. Xử trí:\n4. LÊ HOÀNG PHÚC AN (G) 07:36: A09.9 - Viêm dạ dày - ruột và/hoặc đại tràng không xác định căn nguyên. Xử trí:\n5. NGUYỄN MINH TRÍ (G) 07:38: D21.9 - U lành mô liên kết và/hoặc mô mềm khác, không xác định ( U mô mềm vùng vai trái ). Xử trí:\n6. HUỲNH NGỌC THUẬN (G) 07:39: D21.9 - U mô mềm vùng bìu. Xử trí:\n7. LÊ VĂN GẶP (A) 07:20: K36 - Viêm ruột thừa khác. Xử trí:\n8. BÙI VĂN HIỆP (A) 07:24: K81.9 - Viêm túi mật, không xác định. Xử trí:\n9. BÀNH HỮU DŨNG (A) 07:34: K64.8 - Bệnh trĩ xác định khác. Xử trí:\n10. TRẦN NGỌC CƯỜNG (A) 07:40: K61.0 - Áp xe hậu môn. Xử trí:\n11. NGUYỄN HỮU TÂN (A) 07:41: L02.3 - Áp xe da, nhọt và/hoặc cụm nhọt ở mông. Xử trí:\n12. LÊ VĂN ĐỰC (NGDV1) 07:45: T81.4 - Nhiễm trùng sau can thiệp, không phân loại mục khác (Nhiễm trùng lỗ trocar). Xử trí:\n13. TRẦN NGỌC THÀNH (A) 07:46: K57.3 - Viêm túi thừa manh tràng. Xử trí:\n14. TRẦN VĂN TIẾT (B) 07:47: K56.6 - Tắc nghẽn ruột khác và/hoặc không xác định (Bán tắc ruột/ Vết mổ cũ). Xử trí:",
+      "timeHistory": [],
+      "patients": [
+        {
+          "originalLine": "1. TRƯƠNG VĂN NGÔI (B) 07:37: K64.8 - Bệnh trĩ xác định khác- trĩ sa dạng vòng. Xử trí:",
+          "isChecked": false,
+          "stt": "1",
+          "name": "TRƯƠNG VĂN NGÔI",
+          "cleanName": "trương văn ngôi",
+          "room": "B",
+          "time": "07:37",
+          "diag": "K64.8 - Bệnh trĩ xác định khác- trĩ sa dạng vòng",
+          "note": ""
+        },
+        {
+          "originalLine": "2. NGUYỄN VĂN KEN (E) 07:42: D21.9 - U lành mô liên kết và/hoặc mô mềm khác, không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "2",
+          "name": "NGUYỄN VĂN KEN",
+          "cleanName": "nguyễn văn ken",
+          "room": "E",
+          "time": "07:42",
+          "diag": "D21.9 - U lành mô liên kết và/hoặc mô mềm khác, không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "3. NGUYỄN HỮU THẮNG (G) 07:35: A09.9 - Viêm dạ dày - ruột và/hoặc đại tràng không xác định căn nguyên. Xử trí:",
+          "isChecked": false,
+          "stt": "3",
+          "name": "NGUYỄN HỮU THẮNG",
+          "cleanName": "nguyễn hữu thắng",
+          "room": "G",
+          "time": "07:35",
+          "diag": "A09.9 - Viêm dạ dày - ruột và/hoặc đại tràng không xác định căn nguyên",
+          "note": ""
+        },
+        {
+          "originalLine": "4. LÊ HOÀNG PHÚC AN (G) 07:36: A09.9 - Viêm dạ dày - ruột và/hoặc đại tràng không xác định căn nguyên. Xử trí:",
+          "isChecked": false,
+          "stt": "4",
+          "name": "LÊ HOÀNG PHÚC AN",
+          "cleanName": "lê hoàng phúc an",
+          "room": "G",
+          "time": "07:36",
+          "diag": "A09.9 - Viêm dạ dày - ruột và/hoặc đại tràng không xác định căn nguyên",
+          "note": ""
+        },
+        {
+          "originalLine": "5. NGUYỄN MINH TRÍ (G) 07:38: D21.9 - U lành mô liên kết và/hoặc mô mềm khác, không xác định ( U mô mềm vùng vai trái ). Xử trí:",
+          "isChecked": false,
+          "stt": "5",
+          "name": "NGUYỄN MINH TRÍ",
+          "cleanName": "nguyễn minh trí",
+          "room": "G",
+          "time": "07:38",
+          "diag": "D21.9 - U lành mô liên kết và/hoặc mô mềm khác, không xác định ( U mô mềm vùng vai trái )",
+          "note": ""
+        },
+        {
+          "originalLine": "6. HUỲNH NGỌC THUẬN (G) 07:39: D21.9 - U mô mềm vùng bìu. Xử trí:",
+          "isChecked": false,
+          "stt": "6",
+          "name": "HUỲNH NGỌC THUẬN",
+          "cleanName": "huỳnh ngọc thuận",
+          "room": "G",
+          "time": "07:39",
+          "diag": "D21.9 - U mô mềm vùng bìu",
+          "note": ""
+        },
+        {
+          "originalLine": "7. LÊ VĂN GẶP (A) 07:20: K36 - Viêm ruột thừa khác. Xử trí:",
+          "isChecked": false,
+          "stt": "7",
+          "name": "LÊ VĂN GẶP",
+          "cleanName": "lê văn gặp",
+          "room": "A",
+          "time": "07:20",
+          "diag": "K36 - Viêm ruột thừa khác",
+          "note": ""
+        },
+        {
+          "originalLine": "8. BÙI VĂN HIỆP (A) 07:24: K81.9 - Viêm túi mật, không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "8",
+          "name": "BÙI VĂN HIỆP",
+          "cleanName": "bùi văn hiệp",
+          "room": "A",
+          "time": "07:24",
+          "diag": "K81.9 - Viêm túi mật, không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "9. BÀNH HỮU DŨNG (A) 07:34: K64.8 - Bệnh trĩ xác định khác. Xử trí:",
+          "isChecked": false,
+          "stt": "9",
+          "name": "BÀNH HỮU DŨNG",
+          "cleanName": "bành hữu dũng",
+          "room": "A",
+          "time": "07:34",
+          "diag": "K64.8 - Bệnh trĩ xác định khác",
+          "note": ""
+        },
+        {
+          "originalLine": "10. TRẦN NGỌC CƯỜNG (A) 07:40: K61.0 - Áp xe hậu môn. Xử trí:",
+          "isChecked": false,
+          "stt": "10",
+          "name": "TRẦN NGỌC CƯỜNG",
+          "cleanName": "trần ngọc cường",
+          "room": "A",
+          "time": "07:40",
+          "diag": "K61.0 - Áp xe hậu môn",
+          "note": ""
+        },
+        {
+          "originalLine": "11. NGUYỄN HỮU TÂN (A) 07:41: L02.3 - Áp xe da, nhọt và/hoặc cụm nhọt ở mông. Xử trí:",
+          "isChecked": false,
+          "stt": "11",
+          "name": "NGUYỄN HỮU TÂN",
+          "cleanName": "nguyễn hữu tân",
+          "room": "A",
+          "time": "07:41",
+          "diag": "L02.3 - Áp xe da, nhọt và/hoặc cụm nhọt ở mông",
+          "note": ""
+        },
+        {
+          "originalLine": "12. LÊ VĂN ĐỰC (NGDV1) 07:45: T81.4 - Nhiễm trùng sau can thiệp, không phân loại mục khác (Nhiễm trùng lỗ trocar). Xử trí:",
+          "isChecked": false,
+          "stt": "12",
+          "name": "LÊ VĂN ĐỰC",
+          "cleanName": "lê văn đực",
+          "room": "NGDV1",
+          "time": "07:45",
+          "diag": "T81.4 - Nhiễm trùng sau can thiệp, không phân loại mục khác (Nhiễm trùng lỗ trocar)",
+          "note": ""
+        },
+        {
+          "originalLine": "13. TRẦN NGỌC THÀNH (A) 07:46: K57.3 - Viêm túi thừa manh tràng. Xử trí:",
+          "isChecked": false,
+          "stt": "13",
+          "name": "TRẦN NGỌC THÀNH",
+          "cleanName": "trần ngọc thành",
+          "room": "A",
+          "time": "07:46",
+          "diag": "K57.3 - Viêm túi thừa manh tràng",
+          "note": ""
+        },
+        {
+          "originalLine": "14. TRẦN VĂN TIẾT (B) 07:47: K56.6 - Tắc nghẽn ruột khác và/hoặc không xác định (Bán tắc ruột/ Vết mổ cũ). Xử trí:",
+          "isChecked": false,
+          "stt": "14",
+          "name": "TRẦN VĂN TIẾT",
+          "cleanName": "trần văn tiết",
+          "room": "B",
+          "time": "07:47",
+          "diag": "K56.6 - Tắc nghẽn ruột khác và/hoặc không xác định (Bán tắc ruột/ Vết mổ cũ)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "TQ Nữ",
+      "color": "#cce5f5",
+      "showColor": true,
+      "text": "1. NGUYỄN THỊ NHÂN (F) 07:29: D37.6 - U đoạn cuối ống mật chủ và bóng Vater đã phẫu thuật. Xử trí:\n2. TRẦN THỦY TIÊN (F) 07:34: R10.4 - Đau bụng khác và/hoặc không xác định. Xử trí:\n3. VÕ PHẠM THANH KIỀU (F) 07:33: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:\n4. NGUYỄN THỊ SÁU (NGDV2) 07:30: K57.3 - Viêm túi thừa manh tràng. Xử trí:\n5. NGUYỄN NGỌC HUYỀN ANH (F) 07:35: K80.1 - Sỏi túi mật kèm viêm túi mật khác. Xử trí:\n6. NGUYỄN NGỌC THANH Ý (F) 07:36: R10.4 - Đau bụng khác và/hoặc không xác định. Xử trí:",
+      "timeHistory": [
+        "07:30",
+        "07:00"
+      ],
+      "patients": [
+        {
+          "originalLine": "1. NGUYỄN THỊ NHÂN (F) 07:29: D37.6 - U đoạn cuối ống mật chủ và bóng Vater đã phẫu thuật. Xử trí:",
+          "isChecked": false,
+          "stt": "1",
+          "name": "NGUYỄN THỊ NHÂN",
+          "cleanName": "nguyễn thị nhân",
+          "room": "F",
+          "time": "07:29",
+          "diag": "D37.6 - U đoạn cuối ống mật chủ và bóng Vater đã phẫu thuật",
+          "note": ""
+        },
+        {
+          "originalLine": "2. TRẦN THỦY TIÊN (F) 07:34: R10.4 - Đau bụng khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "2",
+          "name": "TRẦN THỦY TIÊN",
+          "cleanName": "trần thủy tiên",
+          "room": "F",
+          "time": "07:34",
+          "diag": "R10.4 - Đau bụng khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "3. VÕ PHẠM THANH KIỀU (F) 07:33: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "3",
+          "name": "VÕ PHẠM THANH KIỀU",
+          "cleanName": "võ phạm thanh kiều",
+          "room": "F",
+          "time": "07:33",
+          "diag": "K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "4. NGUYỄN THỊ SÁU (NGDV2) 07:30: K57.3 - Viêm túi thừa manh tràng. Xử trí:",
+          "isChecked": false,
+          "stt": "4",
+          "name": "NGUYỄN THỊ SÁU",
+          "cleanName": "nguyễn thị sáu",
+          "room": "NGDV2",
+          "time": "07:30",
+          "diag": "K57.3 - Viêm túi thừa manh tràng",
+          "note": ""
+        },
+        {
+          "originalLine": "5. NGUYỄN NGỌC HUYỀN ANH (F) 07:35: K80.1 - Sỏi túi mật kèm viêm túi mật khác. Xử trí:",
+          "isChecked": false,
+          "stt": "5",
+          "name": "NGUYỄN NGỌC HUYỀN ANH",
+          "cleanName": "nguyễn ngọc huyền anh",
+          "room": "F",
+          "time": "07:35",
+          "diag": "K80.1 - Sỏi túi mật kèm viêm túi mật khác",
+          "note": ""
+        },
+        {
+          "originalLine": "6. NGUYỄN NGỌC THANH Ý (F) 07:36: R10.4 - Đau bụng khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "6",
+          "name": "NGUYỄN NGỌC THANH Ý",
+          "cleanName": "nguyễn ngọc thanh ý",
+          "room": "F",
+          "time": "07:36",
+          "diag": "R10.4 - Đau bụng khác và/hoặc không xác định",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Hậu phẫu",
+      "color": "#fee1e1",
+      "showColor": true,
+      "text": "1. PHẠM THỊ PHƯƠNG UYÊN (BN) 07:48: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:\n2. NGUYỄN PHÚC ĐẠT (BN) 07:51: K65.9 - Viêm phúc mạc do áp xe thành bụng vỡ + viêm ruột thừa thứ phát. Xử trí:\n3. HUỲNH THỊ THÙY LINH (D) 07:33: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:\n4. HUỲNH THỊ KIM THANH (D) 07:38: K80.1 - Sỏi túi mật kèm viêm túi mật khác. Xử trí:\n5. LÊ THỊ LOAN (D) 07:39: K35.8 - Viêm ruột thừa cấp. Xử trí:\n6. NGUYỄN THỊ NỞ (D) 07:42: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:\n7. PHÓ THỊ DIỆU HIỀN (D) 07:43: K42.0 - Thoát vị rốn kèm tắc nghẽn, không hoại thư. Xử trí:\n8. THÂN THỊ HUÊ (D) 07:44: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:\n9. NGUYỄN THỊ DIỄM THÚY (D) 07:47: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:\n10. LÊ THỊ NGỌC SANG (D) 07:50: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:\n11. VÕ THỊ HẬU (E) 07:40: K35.8 - TD Viêm ruột thừa cấp tính. Xử trí:\n12. ĐINH THỊ HAI (E) 07:45: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:\n13. ĐÀO VĂN BẢY (E) 07:46: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:\n14. LÊ BÁ NHÀNH (E) 07:49: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:\n15. ĐẶNG THỊ NGỌC MAI (F) 07:52: R10.4 - Đau bụng khác và/hoặc không xác định. Xử trí:\n16. NGUYỄN VĂN ĐẠT (NGDV4) 07:41: K40.9 - Thoát vị bẹn một bên hoặc không xác định, không tắc nghẽn hoặc hoại thư- Thoát vị bẹn (P). Xử trí:",
+      "timeHistory": [
+        "07:30",
+        "07:00"
+      ],
+      "patients": [
+        {
+          "originalLine": "1. PHẠM THỊ PHƯƠNG UYÊN (BN) 07:48: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "1",
+          "name": "PHẠM THỊ PHƯƠNG UYÊN",
+          "cleanName": "phạm thị phương uyên",
+          "room": "BN",
+          "time": "07:48",
+          "diag": "K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "2. NGUYỄN PHÚC ĐẠT (BN) 07:51: K65.9 - Viêm phúc mạc do áp xe thành bụng vỡ + viêm ruột thừa thứ phát. Xử trí:",
+          "isChecked": false,
+          "stt": "2",
+          "name": "NGUYỄN PHÚC ĐẠT",
+          "cleanName": "nguyễn phúc đạt",
+          "room": "BN",
+          "time": "07:51",
+          "diag": "K65.9 - Viêm phúc mạc do áp xe thành bụng vỡ + viêm ruột thừa thứ phát",
+          "note": ""
+        },
+        {
+          "originalLine": "3. HUỲNH THỊ THÙY LINH (D) 07:33: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "3",
+          "name": "HUỲNH THỊ THÙY LINH",
+          "cleanName": "huỳnh thị thùy linh",
+          "room": "D",
+          "time": "07:33",
+          "diag": "K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "4. HUỲNH THỊ KIM THANH (D) 07:38: K80.1 - Sỏi túi mật kèm viêm túi mật khác. Xử trí:",
+          "isChecked": false,
+          "stt": "4",
+          "name": "HUỲNH THỊ KIM THANH",
+          "cleanName": "huỳnh thị kim thanh",
+          "room": "D",
+          "time": "07:38",
+          "diag": "K80.1 - Sỏi túi mật kèm viêm túi mật khác",
+          "note": ""
+        },
+        {
+          "originalLine": "5. LÊ THỊ LOAN (D) 07:39: K35.8 - Viêm ruột thừa cấp. Xử trí:",
+          "isChecked": false,
+          "stt": "5",
+          "name": "LÊ THỊ LOAN",
+          "cleanName": "lê thị loan",
+          "room": "D",
+          "time": "07:39",
+          "diag": "K35.8 - Viêm ruột thừa cấp",
+          "note": ""
+        },
+        {
+          "originalLine": "6. NGUYỄN THỊ NỞ (D) 07:42: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "6",
+          "name": "NGUYỄN THỊ NỞ",
+          "cleanName": "nguyễn thị nở",
+          "room": "D",
+          "time": "07:42",
+          "diag": "K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "7. PHÓ THỊ DIỆU HIỀN (D) 07:43: K42.0 - Thoát vị rốn kèm tắc nghẽn, không hoại thư. Xử trí:",
+          "isChecked": false,
+          "stt": "7",
+          "name": "PHÓ THỊ DIỆU HIỀN",
+          "cleanName": "phó thị diệu hiền",
+          "room": "D",
+          "time": "07:43",
+          "diag": "K42.0 - Thoát vị rốn kèm tắc nghẽn, không hoại thư",
+          "note": ""
+        },
+        {
+          "originalLine": "8. THÂN THỊ HUÊ (D) 07:44: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "8",
+          "name": "THÂN THỊ HUÊ",
+          "cleanName": "thân thị huê",
+          "room": "D",
+          "time": "07:44",
+          "diag": "K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "9. NGUYỄN THỊ DIỄM THÚY (D) 07:47: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "9",
+          "name": "NGUYỄN THỊ DIỄM THÚY",
+          "cleanName": "nguyễn thị diễm thúy",
+          "room": "D",
+          "time": "07:47",
+          "diag": "K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "10. LÊ THỊ NGỌC SANG (D) 07:50: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "10",
+          "name": "LÊ THỊ NGỌC SANG",
+          "cleanName": "lê thị ngọc sang",
+          "room": "D",
+          "time": "07:50",
+          "diag": "K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "11. VÕ THỊ HẬU (E) 07:40: K35.8 - TD Viêm ruột thừa cấp tính. Xử trí:",
+          "isChecked": false,
+          "stt": "11",
+          "name": "VÕ THỊ HẬU",
+          "cleanName": "võ thị hậu",
+          "room": "E",
+          "time": "07:40",
+          "diag": "K35.8 - TD Viêm ruột thừa cấp tính",
+          "note": ""
+        },
+        {
+          "originalLine": "12. ĐINH THỊ HAI (E) 07:45: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "12",
+          "name": "ĐINH THỊ HAI",
+          "cleanName": "đinh thị hai",
+          "room": "E",
+          "time": "07:45",
+          "diag": "K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "13. ĐÀO VĂN BẢY (E) 07:46: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "13",
+          "name": "ĐÀO VĂN BẢY",
+          "cleanName": "đào văn bảy",
+          "room": "E",
+          "time": "07:46",
+          "diag": "K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "14. LÊ BÁ NHÀNH (E) 07:49: K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "14",
+          "name": "LÊ BÁ NHÀNH",
+          "cleanName": "lê bá nhành",
+          "room": "E",
+          "time": "07:49",
+          "diag": "K35.8 - Viêm ruột thừa cấp tính, khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "15. ĐẶNG THỊ NGỌC MAI (F) 07:52: R10.4 - Đau bụng khác và/hoặc không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "15",
+          "name": "ĐẶNG THỊ NGỌC MAI",
+          "cleanName": "đặng thị ngọc mai",
+          "room": "F",
+          "time": "07:52",
+          "diag": "R10.4 - Đau bụng khác và/hoặc không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "16. NGUYỄN VĂN ĐẠT (NGDV4) 07:41: K40.9 - Thoát vị bẹn một bên hoặc không xác định, không tắc nghẽn hoặc hoại thư- Thoát vị bẹn (P). Xử trí:",
+          "isChecked": false,
+          "stt": "16",
+          "name": "NGUYỄN VĂN ĐẠT",
+          "cleanName": "nguyễn văn đạt",
+          "room": "NGDV4",
+          "time": "07:41",
+          "diag": "K40.9 - Thoát vị bẹn một bên hoặc không xác định, không tắc nghẽn hoặc hoại thư- Thoát vị bẹn (P)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Bệnh nặng",
+      "color": "#ffecc2",
+      "showColor": true,
+      "text": "1. TRẦN THỊ ĐẦM (BN) 07:30: K65.8 - Viêm phúc mạc do thủng tạng rỗng. Xử trí:\n2. BÙI VĂN NĂM (BN) 07:34: S35.2 - Tụ máu mạc treo ruột non CRNN. Xử trí:\n3. LÊ TẤN PHÁT (BN) 07:35: R31 - Tiểu máu không xác định. Xử trí:\n4. LÊ MINH TUẤN (BN) 07:36: K35.2 - Viêm ruột thừa cấp tính kèm viêm phúc mạc toàn bộ. Xử trí:",
+      "timeHistory": [
+        "07:30",
+        "07:00"
+      ],
+      "patients": [
+        {
+          "originalLine": "1. TRẦN THỊ ĐẦM (BN) 07:30: K65.8 - Viêm phúc mạc do thủng tạng rỗng. Xử trí:",
+          "isChecked": false,
+          "stt": "1",
+          "name": "TRẦN THỊ ĐẦM",
+          "cleanName": "trần thị đầm",
+          "room": "BN",
+          "time": "07:30",
+          "diag": "K65.8 - Viêm phúc mạc do thủng tạng rỗng",
+          "note": ""
+        },
+        {
+          "originalLine": "2. BÙI VĂN NĂM (BN) 07:34: S35.2 - Tụ máu mạc treo ruột non CRNN. Xử trí:",
+          "isChecked": false,
+          "stt": "2",
+          "name": "BÙI VĂN NĂM",
+          "cleanName": "bùi văn năm",
+          "room": "BN",
+          "time": "07:34",
+          "diag": "S35.2 - Tụ máu mạc treo ruột non CRNN",
+          "note": ""
+        },
+        {
+          "originalLine": "3. LÊ TẤN PHÁT (BN) 07:35: R31 - Tiểu máu không xác định. Xử trí:",
+          "isChecked": false,
+          "stt": "3",
+          "name": "LÊ TẤN PHÁT",
+          "cleanName": "lê tấn phát",
+          "room": "BN",
+          "time": "07:35",
+          "diag": "R31 - Tiểu máu không xác định",
+          "note": ""
+        },
+        {
+          "originalLine": "4. LÊ MINH TUẤN (BN) 07:36: K35.2 - Viêm ruột thừa cấp tính kèm viêm phúc mạc toàn bộ. Xử trí:",
+          "isChecked": false,
+          "stt": "4",
+          "name": "LÊ MINH TUẤN",
+          "cleanName": "lê minh tuấn",
+          "room": "BN",
+          "time": "07:36",
+          "diag": "K35.2 - Viêm ruột thừa cấp tính kèm viêm phúc mạc toàn bộ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Niệu",
+      "color": "#affdc7",
+      "showColor": true,
+      "text": "1. LÊ VĂN DỂ (BN) 07:00: N20.1 - Sỏi niệu quản (T) 1/3 trên (SA). Xử trí: CT nệu, TPTNT, Nội khoa\n2. LÊ THỊ ÚT (B) 07:01: N20.1 - Sỏi niệu quản (T) nội thành bàng quang 5mm. Xử trí: Nội khoa, +/- Tán sỏi nếu muốn\n3. LÊ THỊ THANH CHÚNG (B) 07:02: N23 - Cơn đau quặn thận không xác định (P). Xử trí: CT hệ niệu, XNTP\n4. CAO THỊ THU NGÂN (B) 07:03: N20.1 - Sỏi niệu quản (P) đoạn nội thành bàng quang #5mm. Xử trí: Nội khoa, Tamsulosin, +/- tán sỏi\n5. HUỲNH THỊ HOÀNG HẢO (B) 07:04: N21.0 - Sỏi bàng quang. Xử trí: Nội khoa, về\n6. NGUYỄN THANH HÀ (B) 07:05: N20.1 - Sỏi niệu quản (P) nội thành bàng quang 4mm. Xử trí: Nội khoa, tamsulosin, về\n7. CHÂU THỊ PHƯƠNG HỒNG (B) 07:14: R31 - Tiểu máu không xác định. Xử trí: Cầm máu, KS vài ngày, XNTP, Lên CT rút JJ sau 10 ngày\n8. LÊ VĂN TÀI (C) 07:06: N20.1 - Sỏi niệu quản (P) 1/3 trên 5mm khúc nối bể thận niệu quản. Xử trí: Thông tiểu, XNTP\n9. TRẦN THANH (C) 07:07: N20.1 - Sỏi niệu quản (T) đoạn nội thành bàng quang 3mm. Xử trí: Nội khoa, Tamsulosin\n10. LÊ HOÀNG NGOAN (C) 07:08: N20.1 - Sỏi niệu quản (P) đoạn nội thành bàng quang 2mm. Xử trí: Nội khoa, Tamsulosin\n11. NGÔ VĂN LỊCH (C) 07:09: N20.1 - Sỏi niệu quản (T) nội thành bàng quang 3mm. Xử trí: Chuyển mổ\n12. VÕ VĂN TÂM (C) 07:10: N20.1 - Sỏi niệu quản (T) nội thành bàng quang 5mm. Xử trí: Nội khoa, Tamsulosin\n13. PHẠM VĂN TÂN (C) 07:11: N20.1 - Sỏi niệu quản (P) 1/3 trên 9mm. Xử trí: XNTP, lên CT tán sỏi, Tamsulosin\n14. CHÂU THỊ MỸ HIỀN (F) 07:12: N20.1 - Sỏi niệu quản (P) đoạn 1/3 dưới #5mm. Xử trí: Nội khoa\n15. NGUYỄN NGỌC SƯƠNG (F) 07:15: N20.1 - Sỏi niệu quản (T) nội thành bàng quang 5mm. Xử trí: Nội khoa, Tamsulosin\n16. PHAN THÀNH TÂM (G) 07:16: N20.1 - Sỏi niệu quản (T) 1/3 giữa 3mm. Xử trí: Nội khoa\n17. BÙI THỊ CẦU (NGDV3) 07:13: N20.1 - Sỏi niệu quản (T) nội thành bàng quang 6mm. Xử trí: Tán sỏi",
+      "timeHistory": [
+        "07:30",
+        "07:00"
+      ],
+      "patients": [
+        {
+          "originalLine": "1. LÊ VĂN DỂ (BN) 07:00: N20.1 - Sỏi niệu quản (T) 1/3 trên (SA). Xử trí: CT nệu, TPTNT, Nội khoa",
+          "isChecked": false,
+          "stt": "1",
+          "name": "LÊ VĂN DỂ",
+          "cleanName": "lê văn dể",
+          "room": "BN",
+          "time": "07:00",
+          "diag": "N20.1 - Sỏi niệu quản (T) 1/3 trên (SA)",
+          "note": "CT nệu, TPTNT, Nội khoa"
+        },
+        {
+          "originalLine": "2. LÊ THỊ ÚT (B) 07:01: N20.1 - Sỏi niệu quản (T) nội thành bàng quang 5mm. Xử trí: Nội khoa, +/- Tán sỏi nếu muốn",
+          "isChecked": false,
+          "stt": "2",
+          "name": "LÊ THỊ ÚT",
+          "cleanName": "lê thị út",
+          "room": "B",
+          "time": "07:01",
+          "diag": "N20.1 - Sỏi niệu quản (T) nội thành bàng quang 5mm",
+          "note": "Nội khoa, +/- Tán sỏi nếu muốn"
+        },
+        {
+          "originalLine": "3. LÊ THỊ THANH CHÚNG (B) 07:02: N23 - Cơn đau quặn thận không xác định (P). Xử trí: CT hệ niệu, XNTP",
+          "isChecked": false,
+          "stt": "3",
+          "name": "LÊ THỊ THANH CHÚNG",
+          "cleanName": "lê thị thanh chúng",
+          "room": "B",
+          "time": "07:02",
+          "diag": "N23 - Cơn đau quặn thận không xác định (P)",
+          "note": "CT hệ niệu, XNTP"
+        },
+        {
+          "originalLine": "4. CAO THỊ THU NGÂN (B) 07:03: N20.1 - Sỏi niệu quản (P) đoạn nội thành bàng quang #5mm. Xử trí: Nội khoa, Tamsulosin, +/- tán sỏi",
+          "isChecked": false,
+          "stt": "4",
+          "name": "CAO THỊ THU NGÂN",
+          "cleanName": "cao thị thu ngân",
+          "room": "B",
+          "time": "07:03",
+          "diag": "N20.1 - Sỏi niệu quản (P) đoạn nội thành bàng quang #5mm",
+          "note": "Nội khoa, Tamsulosin, +/- tán sỏi"
+        },
+        {
+          "originalLine": "5. HUỲNH THỊ HOÀNG HẢO (B) 07:04: N21.0 - Sỏi bàng quang. Xử trí: Nội khoa, về",
+          "isChecked": false,
+          "stt": "5",
+          "name": "HUỲNH THỊ HOÀNG HẢO",
+          "cleanName": "huỳnh thị hoàng hảo",
+          "room": "B",
+          "time": "07:04",
+          "diag": "N21.0 - Sỏi bàng quang",
+          "note": "Nội khoa, về"
+        },
+        {
+          "originalLine": "6. NGUYỄN THANH HÀ (B) 07:05: N20.1 - Sỏi niệu quản (P) nội thành bàng quang 4mm. Xử trí: Nội khoa, tamsulosin, về",
+          "isChecked": false,
+          "stt": "6",
+          "name": "NGUYỄN THANH HÀ",
+          "cleanName": "nguyễn thanh hà",
+          "room": "B",
+          "time": "07:05",
+          "diag": "N20.1 - Sỏi niệu quản (P) nội thành bàng quang 4mm",
+          "note": "Nội khoa, tamsulosin, về"
+        },
+        {
+          "originalLine": "7. CHÂU THỊ PHƯƠNG HỒNG (B) 07:14: R31 - Tiểu máu không xác định. Xử trí: Cầm máu, KS vài ngày, XNTP, Lên CT rút JJ sau 10 ngày",
+          "isChecked": false,
+          "stt": "7",
+          "name": "CHÂU THỊ PHƯƠNG HỒNG",
+          "cleanName": "châu thị phương hồng",
+          "room": "B",
+          "time": "07:14",
+          "diag": "R31 - Tiểu máu không xác định",
+          "note": "Cầm máu, KS vài ngày, XNTP, Lên CT rút JJ sau 10 ngày"
+        },
+        {
+          "originalLine": "8. LÊ VĂN TÀI (C) 07:06: N20.1 - Sỏi niệu quản (P) 1/3 trên 5mm khúc nối bể thận niệu quản. Xử trí: Thông tiểu, XNTP",
+          "isChecked": false,
+          "stt": "8",
+          "name": "LÊ VĂN TÀI",
+          "cleanName": "lê văn tài",
+          "room": "C",
+          "time": "07:06",
+          "diag": "N20.1 - Sỏi niệu quản (P) 1/3 trên 5mm khúc nối bể thận niệu quản",
+          "note": "Thông tiểu, XNTP"
+        },
+        {
+          "originalLine": "9. TRẦN THANH (C) 07:07: N20.1 - Sỏi niệu quản (T) đoạn nội thành bàng quang 3mm. Xử trí: Nội khoa, Tamsulosin",
+          "isChecked": false,
+          "stt": "9",
+          "name": "TRẦN THANH",
+          "cleanName": "trần thanh",
+          "room": "C",
+          "time": "07:07",
+          "diag": "N20.1 - Sỏi niệu quản (T) đoạn nội thành bàng quang 3mm",
+          "note": "Nội khoa, Tamsulosin"
+        },
+        {
+          "originalLine": "10. LÊ HOÀNG NGOAN (C) 07:08: N20.1 - Sỏi niệu quản (P) đoạn nội thành bàng quang 2mm. Xử trí: Nội khoa, Tamsulosin",
+          "isChecked": false,
+          "stt": "10",
+          "name": "LÊ HOÀNG NGOAN",
+          "cleanName": "lê hoàng ngoan",
+          "room": "C",
+          "time": "07:08",
+          "diag": "N20.1 - Sỏi niệu quản (P) đoạn nội thành bàng quang 2mm",
+          "note": "Nội khoa, Tamsulosin"
+        },
+        {
+          "originalLine": "11. NGÔ VĂN LỊCH (C) 07:09: N20.1 - Sỏi niệu quản (T) nội thành bàng quang 3mm. Xử trí: Chuyển mổ",
+          "isChecked": false,
+          "stt": "11",
+          "name": "NGÔ VĂN LỊCH",
+          "cleanName": "ngô văn lịch",
+          "room": "C",
+          "time": "07:09",
+          "diag": "N20.1 - Sỏi niệu quản (T) nội thành bàng quang 3mm",
+          "note": "Chuyển mổ"
+        },
+        {
+          "originalLine": "12. VÕ VĂN TÂM (C) 07:10: N20.1 - Sỏi niệu quản (T) nội thành bàng quang 5mm. Xử trí: Nội khoa, Tamsulosin",
+          "isChecked": false,
+          "stt": "12",
+          "name": "VÕ VĂN TÂM",
+          "cleanName": "võ văn tâm",
+          "room": "C",
+          "time": "07:10",
+          "diag": "N20.1 - Sỏi niệu quản (T) nội thành bàng quang 5mm",
+          "note": "Nội khoa, Tamsulosin"
+        },
+        {
+          "originalLine": "13. PHẠM VĂN TÂN (C) 07:11: N20.1 - Sỏi niệu quản (P) 1/3 trên 9mm. Xử trí: XNTP, lên CT tán sỏi, Tamsulosin",
+          "isChecked": false,
+          "stt": "13",
+          "name": "PHẠM VĂN TÂN",
+          "cleanName": "phạm văn tân",
+          "room": "C",
+          "time": "07:11",
+          "diag": "N20.1 - Sỏi niệu quản (P) 1/3 trên 9mm",
+          "note": "XNTP, lên CT tán sỏi, Tamsulosin"
+        },
+        {
+          "originalLine": "14. CHÂU THỊ MỸ HIỀN (F) 07:12: N20.1 - Sỏi niệu quản (P) đoạn 1/3 dưới #5mm. Xử trí: Nội khoa",
+          "isChecked": false,
+          "stt": "14",
+          "name": "CHÂU THỊ MỸ HIỀN",
+          "cleanName": "châu thị mỹ hiền",
+          "room": "F",
+          "time": "07:12",
+          "diag": "N20.1 - Sỏi niệu quản (P) đoạn 1/3 dưới #5mm",
+          "note": "Nội khoa"
+        },
+        {
+          "originalLine": "15. NGUYỄN NGỌC SƯƠNG (F) 07:15: N20.1 - Sỏi niệu quản (T) nội thành bàng quang 5mm. Xử trí: Nội khoa, Tamsulosin",
+          "isChecked": false,
+          "stt": "15",
+          "name": "NGUYỄN NGỌC SƯƠNG",
+          "cleanName": "nguyễn ngọc sương",
+          "room": "F",
+          "time": "07:15",
+          "diag": "N20.1 - Sỏi niệu quản (T) nội thành bàng quang 5mm",
+          "note": "Nội khoa, Tamsulosin"
+        },
+        {
+          "originalLine": "16. PHAN THÀNH TÂM (G) 07:16: N20.1 - Sỏi niệu quản (T) 1/3 giữa 3mm. Xử trí: Nội khoa",
+          "isChecked": false,
+          "stt": "16",
+          "name": "PHAN THÀNH TÂM",
+          "cleanName": "phan thành tâm",
+          "room": "G",
+          "time": "07:16",
+          "diag": "N20.1 - Sỏi niệu quản (T) 1/3 giữa 3mm",
+          "note": "Nội khoa"
+        },
+        {
+          "originalLine": "17. BÙI THỊ CẦU (NGDV3) 07:13: N20.1 - Sỏi niệu quản (T) nội thành bàng quang 6mm. Xử trí: Tán sỏi",
+          "isChecked": false,
+          "stt": "17",
+          "name": "BÙI THỊ CẦU",
+          "cleanName": "bùi thị cầu",
+          "room": "NGDV3",
+          "time": "07:13",
+          "diag": "N20.1 - Sỏi niệu quản (T) nội thành bàng quang 6mm",
+          "note": "Tán sỏi"
+        }
+      ]
+    }
+  ]
+}
