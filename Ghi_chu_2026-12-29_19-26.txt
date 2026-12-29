@@ -1,0 +1,6 @@
+﻿Tôi tính dùng chức năng build của ai google studio để tạo 1 trang web với chức năng sau:
+- Upload file âm thanh nhiều định dạng
+- Chỉnh sửa file như: giảm nhiễu, tăng độ rõ nét, giảm gắt, giảm khàn
+- Giả lập để tạo file âm thanh chuẩn: chỉ cần chọn nguồn micro của file âm thanh (điện thoại, laptop, micro consender, dynamic,...), hệ thống sẽ nhận diện tương ứng để tối ưu các đặc tính âm thanh như độ trong, rõ nét, đồng đều âm thanh,... sao cho tạo âm thanh đầu ra là kiển giả lập âm thanh studio 2 chanel (hoặc môn tuỳ lựa chọn)
+- Các hiệu chỉnh âm thanh là tự động qua 1 nút bấm, và có thể hiệu chỉnh tay thêm theo ý thích
+- Xuất file đầu ra nhiều định dạng chuẩn
